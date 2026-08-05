@@ -1,4 +1,4 @@
-name: "DocProof"
+name: "VeriFenceAction"
 description: "Runs the code examples embedded in your Markdown docs and fails the PR if they're broken."
 author: "Ridadata"
 branding:
