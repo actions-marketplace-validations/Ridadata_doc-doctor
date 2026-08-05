@@ -1,6 +1,6 @@
 name: "Doc Doctor"
 description: "Runs the code examples embedded in your Markdown docs and fails the PR if they're broken."
-author: "your-username"
+author: "Ridadata"
 branding:
   icon: "check-circle"
   color: "green"

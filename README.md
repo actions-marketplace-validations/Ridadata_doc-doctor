@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: your-username/doc-doctor@v1
+      - uses: Ridadata/doc-doctor@v1
 ```
 
 On failure, Doc Doctor posts one summarized PR comment showing which snippet
