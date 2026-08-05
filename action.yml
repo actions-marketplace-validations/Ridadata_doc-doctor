@@ -1,0 +1,30 @@
+name: "Doc Doctor"
+description: "Runs the code examples embedded in your Markdown docs and fails the PR if they're broken."
+author: "your-username"
+branding:
+  icon: "check-circle"
+  color: "green"
+
+inputs:
+  paths:
+    description: "Glob of Markdown files to scan, relative to repo root."
+    required: false
+    default: "README.md,docs/**/*.md"
+  timeout-seconds:
+    description: "Max seconds a single snippet may run before it's marked failed."
+    required: false
+    default: "10"
+  github-token:
+    description: "Token used to post the summary PR comment. Defaults to the workflow's GITHUB_TOKEN."
+    required: false
+    default: "${{ github.token }}"
+
+outputs:
+  passed:
+    description: "Number of snippets that ran successfully."
+  failed:
+    description: "Number of snippets that failed."
+
+runs:
+  using: "node20"
+  main: "dist/index.js"
